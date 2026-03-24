@@ -1,0 +1,62 @@
+export const theme = {
+  colors: {
+    primary: '#0B6E4F',
+    secondary: '#1E88E5',
+    background: '#F6F8FA',
+    surface: '#FFFFFF',
+    surfaceAlt: '#F8FAFC',
+    text: '#0F172A',
+    textMuted: '#475569',
+    border: 'rgba(15, 23, 42, 0.08)',
+    borderStrong: 'rgba(15, 23, 42, 0.16)',
+    focus: 'rgba(11, 110, 79, 0.18)',
+    primarySoft: 'rgba(11, 110, 79, 0.12)',
+    secondarySoft: 'rgba(30, 136, 229, 0.12)',
+    danger: '#DC2626',
+    dangerSoft: 'rgba(220, 38, 38, 0.12)',
+    warning: '#F59E0B',
+    warningSoft: 'rgba(245, 158, 11, 0.12)',
+    success: '#16A34A',
+    successSoft: 'rgba(22, 163, 74, 0.12)',
+    overlay: 'rgba(15, 23, 42, 0.54)',
+  },
+  radii: {
+    sm: '12px',
+    md: '16px',
+    lg: '20px',
+    xl: '24px',
+    pill: '999px',
+  },
+  shadows: {
+    soft: '0 10px 28px rgba(15, 23, 42, 0.08)',
+    card: '0 18px 44px rgba(15, 23, 42, 0.08)',
+    floating: '0 24px 70px rgba(15, 23, 42, 0.22)',
+    hero: '0 28px 60px rgba(8, 51, 68, 0.28)',
+  },
+  typography: {
+    fontFamily: [
+      'Inter',
+      'system-ui',
+      '-apple-system',
+      'Segoe UI',
+      'Roboto',
+      'Arial',
+      'sans-serif',
+    ].join(','),
+  },
+  breakpoints: {
+    xs: '480px',
+    sm: '640px',
+    md: '768px',
+    lg: '1024px',
+    xl: '1280px',
+  },
+  layout: {
+    maxContent: '1180px',
+    maxForm: '620px',
+    navWidth: '280px',
+    contactsSidebar: '320px',
+  },
+} as const
+
+export type AppTheme = typeof theme
